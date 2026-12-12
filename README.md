@@ -2,7 +2,7 @@
 
 **AI Systems, Mobile & Full-Stack Engineer** · B.E. in Computer Science & Engineering @ Methodist College of Engineering & Technology, Hyderabad, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_3D_Experience-10b981?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-beige-eta-84.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_3D_Experience-10b981?style=flat-square&logo=cloudflareworkers&logoColor=white)](https://portfolio.syedaafaqarif2021.workers.dev)
 [![Email](https://img.shields.io/badge/Email-syedaafaqarif2021%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:syedaafaqarif2021@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Arif13010-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arif13010)
 
@@ -38,5 +38,5 @@ I build practical, full-stack applications and AI-powered tools focused on real-
 
 ### Connect
 
-- **Live Portfolio:** [portfolio-beige-eta-84.vercel.app](https://portfolio-beige-eta-84.vercel.app)
+- **Live Portfolio:** [portfolio.syedaafaqarif2021.workers.dev](https://portfolio.syedaafaqarif2021.workers.dev)
 - **Email:** [syedaafaqarif2021@gmail.com](mailto:syedaafaqarif2021@gmail.com)
