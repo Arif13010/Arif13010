@@ -23,7 +23,7 @@ I build practical, full-stack applications and AI-powered tools focused on real-
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[RigForge AI](https://github.com/Arif13010/RigForge-AI)** | Interactive PC build planner featuring a 3D hardware inspector, deterministic compatibility engine, Smartprix-style side-by-side part comparator, D3/budget visualizer, and AI build assistant with live INR/USD conversion. | TypeScript, React 19, Three.js, D3.js, Express, Tailwind CSS, Gemini AI | [Live App](https://rigforge-ai.vercel.app) · [Source](https://github.com/Arif13010/RigForge-AI) |
-| **[PillSync](https://github.com/Arif13010/PillSync)** | AI-powered handwritten prescription reader, 7-language Indian prescription translator, clinical adherence & refill-runway companion with Android home widget. | TypeScript, React, Capacitor Android, OCR (Tesseract), Gemini AI | [Latest Release (v1.9 APK)](https://github.com/Arif13010/PillSync/releases/latest) · [Source](https://github.com/Arif13010/PillSync) |
+| **[PillSync](https://github.com/Arif13010/PillSync)** | AI-powered handwritten prescription reader, 7-language Indian prescription translator, clinical adherence & refill-runway companion with Android home widget. | TypeScript, React, Capacitor Android, OCR (Tesseract), Gemini AI | [Latest Release (v2.0 APK)](https://github.com/Arif13010/PillSync/releases/latest) · [Source](https://github.com/Arif13010/PillSync) |
 
 ---
 
